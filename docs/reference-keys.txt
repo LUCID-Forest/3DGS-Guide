@@ -1,3 +1,7 @@
-down-the-rabbit-hole
-the-pool-of-tears
-a-caucus-race-and-a-long-tale
+what-is-gaussian-splatting
+camera
+parameters-to-use-for-capture
+for-3ds
+examples
+processing
+use-spirula-studio

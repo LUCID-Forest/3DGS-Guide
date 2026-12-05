@@ -13,7 +13,7 @@ library(rmarkdown)
 library(bookdown)
 
 ## 1. render book locally 
-#### or clicking the *Build book* button which should appear in the Build tab 
+#### or clicking the *Build book* button in the Build tab 
 #### (in the same pane as Environment, History, Connections, ...).
 bookdown::render_book("index.Rmd")
 
@@ -22,6 +22,11 @@ browseURL("docs/index.html")
 #### or open `index.html` in a browser
 
 ## 3. commit and push all changed files to GitHub
-
+#### a. go to Git tab on the right -> 
+#### b. select all files
+#### c. press Commit button
+#### d. enter name under commit message box
+#### e. press Commit button  under message box
+#### f. press Push button with upwards green arrow
 
 ## repeat steps 1-3 above every time you update the book online!

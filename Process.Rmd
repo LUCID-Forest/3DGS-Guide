@@ -1,0 +1,12 @@
+# Processing
+## Use Spirula Studio
+
+automatically extract frames from the video and estimate camera locations using structure-from-motion algorithm to create an initial sparse point cloud used as start point to create Gaussians
+
+
+##Masking
+##Best parameters:
+
+
+##Clean Up
+

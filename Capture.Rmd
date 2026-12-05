@@ -1,0 +1,26 @@
+# 360 camera
+
+##D4S lab;
+- two Insta360x3
+- two Insta360x5
+
+![Insta360x5 Camera](https://i5.walmartimages.ca/asr/3af027c1-cdbf-4166-adc0-7bec4a860992.43e4c6454230dec6c0bb7f279dbd3b24.png?odnHeight=2000&odnWidth=2000&odnBg=FFFFFF)
+
+
+## Parameters to use for capture
+### Bounded {-}
+in a closed room, etc
+
+### Unbounded {-}
+outside
+
+### People {-}
+people as subjects
+
+## For 3DS;
+Lock the White Balance and Exposure
+Try to keep movement consistent
+need parallax from capture path
+Sharp quality is better than quantty
+Highest practical resolution
+

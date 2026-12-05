@@ -4,6 +4,11 @@ author: "Averyl Shifflett"
 date: "`r Sys.Date()`"
 site: bookdown::bookdown_site
 ---
+# What is Gaussian Splatting?
+3D scene representation using a type of radiance field rendering 
+Each scene is rendered from the overlap of small ellipsoid Gaussians that each have an associated colour, shape, and transparency
 
-# Down the rabbit-hole
 
+> "I wish the world was 3D"
+>
+> --- Averyl
