@@ -1,4 +1,4 @@
-#DGS tutorial created by Averyl Shifflett as part of a Fall 2026 Co-Op work term with the Defroestation Monnintoring group at PFC
+#DGS tutorial created by Averyl Shifflett as part of a Fall 2026 Co-Op work term with the Defroestation Monitoring group at PFC
 
 
 
