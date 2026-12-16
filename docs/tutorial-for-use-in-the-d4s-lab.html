@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>1 Tutorial (for use in the D4S Lab) | 3DGS Guide</title>
+  <meta name="description" content="1 Tutorial (for use in the D4S Lab) | 3DGS Guide" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="1 Tutorial (for use in the D4S Lab) | 3DGS Guide" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="1 Tutorial (for use in the D4S Lab) | 3DGS Guide" />
+  
+  
+  
+
+<meta name="author" content="Averyl Shifflett" />
+
+
+<meta name="date" content="2026-12-16" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="index.html"/>
+<link rel="next" href="resources.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./">3DGSguide</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Background Information</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#what-is-gaussian-splatting"><i class="fa fa-check"></i>What is Gaussian Splatting?</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#how-does-it-work"><i class="fa fa-check"></i>How does it work?</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#history"><i class="fa fa-check"></i>History</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#applications"><i class="fa fa-check"></i>Applications</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#examples"><i class="fa fa-check"></i>Examples</a></li>
+</ul></li>
+<li class="chapter" data-level="1" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html"><i class="fa fa-check"></i><b>1</b> Tutorial (for use in the D4S Lab)</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#image-capture"><i class="fa fa-check"></i><b>1.1</b> Image Capture</a>
+<ul>
+<li class="chapter" data-level="" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#camera-insta360-x5"><i class="fa fa-check"></i>Camera: Insta360 X5</a></li>
+<li class="chapter" data-level="1.1.1" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#capture-parameters"><i class="fa fa-check"></i><b>1.1.1</b> Capture Parameters</a></li>
+</ul></li>
+<li class="chapter" data-level="1.2" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#image-processing"><i class="fa fa-check"></i><b>1.2</b> Image Processing</a>
+<ul>
+<li class="chapter" data-level="" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#spirula-studio"><i class="fa fa-check"></i><em>Spirula Studio</em></a></li>
+<li class="chapter" data-level="1.2.1" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#launch-spirula-studio-and-create-a-new-dataset"><i class="fa fa-check"></i><b>1.2.1</b> Launch Spirula Studio and Create a New Dataset</a></li>
+<li class="chapter" data-level="1.2.2" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#add-your-camera-files"><i class="fa fa-check"></i><b>1.2.2</b> Add your Camera Files</a></li>
+<li class="chapter" data-level="1.2.3" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#trim-the-video"><i class="fa fa-check"></i><b>1.2.3</b> Trim the Video</a></li>
+<li class="chapter" data-level="1.2.4" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#set-your-output-folder-directory"><i class="fa fa-check"></i><b>1.2.4</b> Set your Output Folder directory</a></li>
+<li class="chapter" data-level="1.2.5" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#set-the-preset-to-360-camera-default-settings"><i class="fa fa-check"></i><b>1.2.5</b> Set the Preset to 360-camera default settings</a></li>
+<li class="chapter" data-level="1.2.6" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#edit-the-settings"><i class="fa fa-check"></i><b>1.2.6</b> Edit the Settings</a></li>
+<li class="chapter" data-level="1.2.7" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#turn-on-masking"><i class="fa fa-check"></i><b>1.2.7</b> Turn on Masking</a></li>
+<li class="chapter" data-level="" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#outputs"><i class="fa fa-check"></i>Outputs:</a></li>
+</ul></li>
+<li class="chapter" data-level="1.3" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#splat-processing"><i class="fa fa-check"></i><b>1.3</b> Splat Processing</a>
+<ul>
+<li class="chapter" data-level="" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#supersplat"><i class="fa fa-check"></i><em>SuperSplat</em></a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="resources.html"><a href="resources.html"><i class="fa fa-check"></i>Resources</a></li>
+<li class="divider"></li>
+<li><a href="https://github.com/rstudio/bookdown" target="blank">Published with bookdown</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">3DGS Guide</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="tutorial-for-use-in-the-d4s-lab" class="section level1 hasAnchor" number="1">
+<h1><span class="header-section-number">1</span> Tutorial (for use in the D4S Lab)<a href="tutorial-for-use-in-the-d4s-lab.html#tutorial-for-use-in-the-d4s-lab" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>Here we will walk through an example of a workflow for use in the D4S lab with available equipment and downloaded software programs.</p>
+<p><strong>D4S Lab</strong> <a href="https://superspl.at/scene/2659563f"><strong>Example Splat</strong></a> {-}
+<em>Skip to the Examples at the end of this section to see more splats!</em></p>
+<div id="image-capture" class="section level2 hasAnchor" number="1.1">
+<h2><span class="header-section-number">1.1</span> Image Capture<a href="tutorial-for-use-in-the-d4s-lab.html#image-capture" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<div id="camera-insta360-x5" class="section level3 unnumbered hasAnchor">
+<h3>Camera: Insta360 X5<a href="tutorial-for-use-in-the-d4s-lab.html#camera-insta360-x5" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<div class="float">
+<img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/insta360x5camera.jpg?raw=true" alt="Insta3560 X5 camera" />
+<div class="figcaption">Insta3560 X5 camera</div>
+</div>
+<p>Provides the following <a href="https://www.youtube.com/watch?v=l8552YkL0HE&amp;t=144s">file formats</a>:</p>
+<div id="images" class="section level5 unnumbered hasAnchor">
+<h5>Images:<a href="tutorial-for-use-in-the-d4s-lab.html#images" class="anchor-section" aria-label="Anchor link to header"></a></h5>
+<ul>
+<li><strong>INSP:</strong> Insta360 Original Photo format<br />
+</li>
+<li><strong>DNG:</strong> Digital Negative - large unprocessed RAW photos</li>
+</ul>
+</div>
+<div id="videos" class="section level5 unnumbered hasAnchor">
+<h5>Videos:<a href="tutorial-for-use-in-the-d4s-lab.html#videos" class="anchor-section" aria-label="Anchor link to header"></a></h5>
+<ul>
+<li><strong>INSV:</strong> Insta360 Original Video format</li>
+<li><strong>LRV:</strong> Low-Resolution Video - small preview video files</li>
+</ul>
+<p>You can open, view, and edit all these files using the <a href="https://www.insta360.com/download/app/studio2019">Insta360 Studio app</a> but you don’t need to do any pre-processing before you use them in the 3DGS process!</p>
+</div>
+</div>
+<div id="capture-parameters" class="section level3 hasAnchor" number="1.1.1">
+<h3><span class="header-section-number">1.1.1</span> Capture Parameters<a href="tutorial-for-use-in-the-d4s-lab.html#capture-parameters" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>The best settings will depend on what you are trying to capture, but in general use:</p>
+<p><strong>PureVideo mode at 8k and 30fps</strong><br />
+<em>Note: this will automatically enhance your images in low light conditions but will also affect any text you have in view of the shot</em></p>
+<p>Always shoot with the highest practical resolution and lock the exposure to keep the lighting as consistent as possible</p>
+<p>Attach the camera to a telescoping pole/ selfie stick and move consistently throughout the space. Try not to make any sharp turns since the parallax from the capture path is needed to create the dataset</p>
+<div id="types-of-scenes" class="section level5 unnumbered hasAnchor">
+<h5>Types of scenes<a href="tutorial-for-use-in-the-d4s-lab.html#types-of-scenes" class="anchor-section" aria-label="Anchor link to header"></a></h5>
+<ul>
+<li>Bounded Scenes: inside</li>
+<li>Unbounded Scenes: outside<br />
+– Avoid changes in light (like going from direct sun to shadow)<br />
+– Capture past the intended boundary of your scene</li>
+<li>People<br />
+– Keep videos short as subjects will need to stay as still as possible!<br />
+– It’s impossible to avoid all uncanny valley effects, but make sure to get a close up shot of each face as you’re capturing</li>
+</ul>
+<p>Some more tips here with this <a href="https://www.freegaussian.ai/blog/insta360-to-gaussian-splat">Insta360 Shooting Guide</a></p>
+</div>
+</div>
+</div>
+<div id="image-processing" class="section level2 hasAnchor" number="1.2">
+<h2><span class="header-section-number">1.2</span> Image Processing<a href="tutorial-for-use-in-the-d4s-lab.html#image-processing" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<div id="spirula-studio" class="section level3 unnumbered hasAnchor">
+<h3><em>Spirula Studio</em><a href="tutorial-for-use-in-the-d4s-lab.html#spirula-studio" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Spirula Studio is a free open-source 3D Gaussian Splatting pipeline that lets you edit and process videos, create datasets, and train models all together.</p>
+<p>Upload your 360 videos to automatically extract frames from the video and estimate camera locations using a Structure-from-Motion algorithm to create an initial sparse point cloud used as start point to create Gaussians.</p>
+</div>
+<div id="launch-spirula-studio-and-create-a-new-dataset" class="section level3 hasAnchor" number="1.2.1">
+<h3><span class="header-section-number">1.2.1</span> Launch Spirula Studio and Create a New Dataset<a href="tutorial-for-use-in-the-d4s-lab.html#launch-spirula-studio-and-create-a-new-dataset" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_CreateDataset.png?raw=true" alt="Spirula launch page" /><br />
+From the Spirula Studio launch page you can open already created datasets, open models or reconstructions, see your activity history and more.</p>
+</div>
+<div id="add-your-camera-files" class="section level3 hasAnchor" number="1.2.2">
+<h3><span class="header-section-number">1.2.2</span> Add your Camera Files<a href="tutorial-for-use-in-the-d4s-lab.html#add-your-camera-files" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_AddVideos.png?raw=true" alt="Add Camera Files" /><br />
+You can upload multiple photos/ videos at a time, upload an already created dataset, and can even add LiDAR data!</p>
+</div>
+<div id="trim-the-video" class="section level3 hasAnchor" number="1.2.3">
+<h3><span class="header-section-number">1.2.3</span> Trim the Video<a href="tutorial-for-use-in-the-d4s-lab.html#trim-the-video" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<div class="float">
+<img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_VideoTrim.png?raw=true" alt="Video Editing" />
+<div class="figcaption">Video Editing</div>
+</div>
+<p>The video might take a while to load and finish decodingd, but once it does you’re able to play the video and trim it using the green and red sliders along the bottom to cut out frames from the beginning and end of the video where you’re touching the camera record button or adjusting the selfie stick.<br />
+If you have multiple videos/images you can click between them on the left and trim them individually.</p>
+</div>
+<div id="set-your-output-folder-directory" class="section level3 hasAnchor" number="1.2.4">
+<h3><span class="header-section-number">1.2.4</span> Set your Output Folder directory<a href="tutorial-for-use-in-the-d4s-lab.html#set-your-output-folder-directory" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_SetOutputLocation.png?raw=true" alt="Set Output Folder" /><br />
+Once you’ve trimmed the input videos, you can make other changes but extracting 2 frames per second is a good default setting. Below your input files, you can click on the Browse button to set an output directory for the created dataset.</p>
+</div>
+<div id="set-the-preset-to-360-camera-default-settings" class="section level3 hasAnchor" number="1.2.5">
+<h3><span class="header-section-number">1.2.5</span> Set the Preset to 360-camera default settings<a href="tutorial-for-use-in-the-d4s-lab.html#set-the-preset-to-360-camera-default-settings" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_ChangePreset.png?raw=true" alt="Set Preset" /><br />
+Once you’ve set up the rest of your settings you can come back here to save a new preset if you’ve made changes and want to remember what settings you used.</p>
+</div>
+<div id="edit-the-settings" class="section level3 hasAnchor" number="1.2.6">
+<h3><span class="header-section-number">1.2.6</span> Edit the Settings<a href="tutorial-for-use-in-the-d4s-lab.html#edit-the-settings" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_Settings.png?raw=true" alt="Edit Settings" /><br />
+Click the two highlighted boxes and keep the default levels.<br />
+<em>Adapt the rate to motion</em> will allow Spirula to select more frames per second (higher than the default of 2 fps we set above) when the camera is moving faster.<br />
+<em>Skip blurry frames</em> sets a blur threshold used when extracting frames. The quality of the reconstruction will depend on the resolution and clarity of the frames used.</p>
+</div>
+<div id="turn-on-masking" class="section level3 hasAnchor" number="1.2.7">
+<h3><span class="header-section-number">1.2.7</span> Turn on Masking<a href="tutorial-for-use-in-the-d4s-lab.html#turn-on-masking" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_Masking.png?raw=true" alt="Edit Settings" />
+Click the box to <em>Hide masked areas from the reconstruction too</em> . Use the drop down menus to select a Model and text detector. If this is your first time you’ll need to wait while each model downloads.<br />
+This allows a computer vision SAM (Segment Anything Model) to analyse frames and mask out unwanted objects from each frame responding to your prompts.</p>
+<p>Click to <em>Try the mask…</em></p>
+<div class="float">
+<img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_TryTheMask2.png?raw=true" alt="Try the Mask" />
+<div class="figcaption">Try the Mask</div>
+</div>
+<p>A pop-up will open and allow you to edit the mask. Using the slider at the bottom you can move between frames from each half of the camera and click the <em>Try it</em> button to open the preview.</p>
+<p>Everything highlighted in red on the preview frame will be removed from the reconstruction.</p>
+<div class="float">
+<img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_TryTheMask1.png?raw=true" alt="Try the Mask" />
+<div class="figcaption">Try the Mask</div>
+</div>
+<p>The mask will come pre-loaded with suggested text prompts that you can edit, or click the arrow to select from more <em>Common Subjects</em>.</p>
+<p>If there’s something else you want masked out that isn’t working from a text prompt you can click on specific objects in the preview.</p>
+<p>Make sure you’ve clicked the box to <em>Cut away the fisheye border</em> and adjust the slider to a level that looks good in the preview.</p>
+</div>
+<div id="outputs" class="section level3 unnumbered hasAnchor">
+<h3>Outputs:<a href="tutorial-for-use-in-the-d4s-lab.html#outputs" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<div id="understanding-the-file-formats" class="section level4 unnumbered hasAnchor">
+<h4>Understanding the file formats<a href="tutorial-for-use-in-the-d4s-lab.html#understanding-the-file-formats" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>PLY (Polygon File Format) is the current industry standard for Gaussian splats. Able to store position, scale, rotation, opacity, and spherical harmonics coefficients for each Gaussian. Uncompressed files are large (~248 bytes per Gaussian)</p>
+<p>Compressed PLY from PlayCanvas/SuperSplat offers approximately 4x compression by dropping spherical harmonics data, trading some view-dependent color accuracy for smaller files.</p>
+<p>For format conversion, 3dgsconverter (Python CLI) and gsbox (cross-platform CLI) handle most conversions, while SuperSplat can export to multiple formats through its browser interface.</p>
+</div>
+</div>
+</div>
+<div id="splat-processing" class="section level2 hasAnchor" number="1.3">
+<h2><span class="header-section-number">1.3</span> Splat Processing<a href="tutorial-for-use-in-the-d4s-lab.html#splat-processing" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<div id="supersplat" class="section level3 unnumbered hasAnchor">
+<h3><em>SuperSplat</em><a href="tutorial-for-use-in-the-d4s-lab.html#supersplat" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>SuperSplat hosting provides the simplest path : edit your splat in the browser, export as HTML Viewer, and host on GitHub Pages, Netlify, or Vercel (all free). The result is a shareable URL that works on any modern browser.</p>
+
+</div>
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="index.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="resources.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/lunr.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "night",
+    "family": "serif",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/averylshifflett/3dgs-guide/edit/main/Tutorial.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": "https://github.com/averylshifFlett/3dgs-guide/blob/main/Tutorial.Rmd",
+    "text": null
+  },
+  "download": null,
+  "search": {
+    "engine": "lunr",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection",
+    "scroll_highlight": true
+  },
+  "toolbar": {
+    "position": "fixed"
+  },
+  "info": true
+});
+});
+</script>
+
+</body>
+
+</html>

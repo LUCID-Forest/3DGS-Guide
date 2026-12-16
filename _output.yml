@@ -21,14 +21,4 @@ bookdown::gitbook:
       theme: night
       family: serif
       size: 2
-    sharing:
-      facebook: true
-      github: false
-      twitter: true
-      linkedin: false
-      weibo: false
-      instapaper: false
-      vk: false
-      whatsapp: false
-      all: ['facebook', 'twitter', 'linkedin', 'weibo', 'instapaper']
     info: true

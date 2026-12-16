@@ -1,14 +1,87 @@
 --- 
-title: "3dgs Guide"
+title: "3DGS Guide"
 author: "Averyl Shifflett"
 date: "`r Sys.Date()`"
 site: bookdown::bookdown_site
 ---
-# What is Gaussian Splatting?
-3D scene representation using a type of radiance field rendering 
-Each scene is rendered from the overlap of small ellipsoid Gaussians that each have an associated colour, shape, and transparency
+
+# Background Information {-}
+
+## What is Gaussian Splatting?   {-}
+3D Gaussian Splatting (or 3DGS) is a type of [radiance field representation](https://radiancefields.com/what-is-gaussian-splatting) that explicitly renders a scene using small ellipsoids called Gaussians. Each Gaussian has a specific position, size and orientation, as well as associated colour and transparency. This allows the scene to render in real-time as a user navigates throughout the Gaussians overlapping in 3D space and to account for changes in viewing angle using spherical harmonics and lots of math.
+
+ 
+## How does it work? {-}
+3DGS scenes can be made from either still images from different angles, frames extracted from videos, or a combination of both!  
+1. **Structure-from-Motion** algorithm uses parallax and viewing angles to determine camera locations and create a sparse point cloud from input images   
+2. **Gaussian initialization**: uses the sparse point cloud as seed points for initial Gaussians   
+3. **Optimization process** : iteratively refines the Gaussians by comparing each render to the initial images
+
+If you're interested in learning more, you can find the original paper and repository [here](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/)! For now, all you need to understand is that a scene is made up of overlapping little shapes 
+
+## History {-}
+
+This Gaussian Splatting technique was published in 2023 by Kerbl *et al.* in their paper [3D Gaussian Splatting for Real-Time Radiance Field Rendering](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/).
+
+The world is a 3D place and trying to model in 3D 
+
+Old surveying methods used triangles and angles
+
+Then photogrammetry : good at shape and measurement but struggle with reflective and thin surfaces
+
+Structure AND lifelike appearance (2020 NeRF!!)
 
 
-> "I wish the world was 3D"
->
-> --- Averyl
+
+Radiance field output (volumetric representation of how scene looks incl view-dependent effects) VS photogrammetry : produces mesh and texture (output is geometry, surface model)
+
+## Applications {-}
+Asset change and monitoring
+
+- Radiance fields in workflows
+
+- Historical reconstructions (if enough photos!)
+
+- Better understand -> better decisions
+
+- Help understand enviroment
+
+- City planning
+
+- Disaster planning and emergency response (time is essential!)
+
+- Research to industrial uses
+
+- Gaussian splat = individual coloured points built from appearance
+
+- Virtual time machines (infrastructure installation later hidden at construction for example)
+
+- Artificial intelligence models that can understand scenes (LLM) Change detection, Hazard detection
+
+- Radiance Fields queriable environments soon (not just lifelike 3D representations!)
+
+- Scaleable
+
+ Photogrammetry reconstruction issues with glass/ thin structures etc
+
+o Survey grade measurements
+
+o Reuse photogrammetry images
+
+o Splatting can be captured and shared by url
+
+o Communicate future plans
+
+o 3D timelapse
+
+
+## Examples {-}
+#### Caving {-}
+November 29, 2026 -  White Balcony near Port Renfrew BC
+[Middle Balcony](https://superspl.at/scene/0e38bdf4)  
+[Upper Balcony](https://superspl.at/scene/4e0f2ee2)  
+[Both Balconies](https://www.markdownguide.org)  
+[Main Entrance](https://superspl.at/scene/1018581c)  
+[Waiting Room](https://superspl.at/scene/d0483836)
+
+
