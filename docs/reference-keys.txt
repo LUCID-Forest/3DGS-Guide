@@ -9,4 +9,13 @@ set-your-output-folder-directory
 set-the-preset-to-360-camera-default-settings
 edit-the-settings
 turn-on-masking
+optional-depth-estimation-and-dense-point-cloud
+set-training-to-start-after-creating-the-dataset
+create-the-dataset
 splat-processing
+open-splat-in-editor
+how-to-navigate
+orient-the-scene
+size-the-scene
+clean-up-floaters
+save-and-export-file

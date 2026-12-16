@@ -17,63 +17,11 @@ site: bookdown::bookdown_site
 2. **Gaussian initialization**: uses the sparse point cloud as seed points for initial Gaussians   
 3. **Optimization process** : iteratively refines the Gaussians by comparing each render to the initial images
 
-If you're interested in learning more, you can find the original paper and repository [here](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/)! For now, all you need to understand is that a scene is made up of overlapping little shapes 
+If you're interested in learning more, you can find the original paper and repository [here](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/)! For now, all you need to understand is that a scene is made up of overlapping little shapes.
 
 ## History {-}
 
-This Gaussian Splatting technique was published in 2023 by Kerbl *et al.* in their paper [3D Gaussian Splatting for Real-Time Radiance Field Rendering](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/).
-
-The world is a 3D place and trying to model in 3D 
-
-Old surveying methods used triangles and angles
-
-Then photogrammetry : good at shape and measurement but struggle with reflective and thin surfaces
-
-Structure AND lifelike appearance (2020 NeRF!!)
-
-
-
-Radiance field output (volumetric representation of how scene looks incl view-dependent effects) VS photogrammetry : produces mesh and texture (output is geometry, surface model)
-
 ## Applications {-}
-Asset change and monitoring
-
-- Radiance fields in workflows
-
-- Historical reconstructions (if enough photos!)
-
-- Better understand -> better decisions
-
-- Help understand enviroment
-
-- City planning
-
-- Disaster planning and emergency response (time is essential!)
-
-- Research to industrial uses
-
-- Gaussian splat = individual coloured points built from appearance
-
-- Virtual time machines (infrastructure installation later hidden at construction for example)
-
-- Artificial intelligence models that can understand scenes (LLM) Change detection, Hazard detection
-
-- Radiance Fields queriable environments soon (not just lifelike 3D representations!)
-
-- Scaleable
-
- Photogrammetry reconstruction issues with glass/ thin structures etc
-
-o Survey grade measurements
-
-o Reuse photogrammetry images
-
-o Splatting can be captured and shared by url
-
-o Communicate future plans
-
-o 3D timelapse
-
 
 ## Examples {-}
 #### Caving {-}

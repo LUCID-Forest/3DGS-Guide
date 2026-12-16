@@ -1,4 +1,3 @@
-#### set up
 ##set RStudio theme (important!)------
 #https://github.com/emhogg/r_studio_themes/blob/main/README.md 
 install.packages("rstudioapi")

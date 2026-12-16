@@ -102,11 +102,19 @@
 <li class="chapter" data-level="1.2.5" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#set-the-preset-to-360-camera-default-settings"><i class="fa fa-check"></i><b>1.2.5</b> Set the Preset to 360-camera default settings</a></li>
 <li class="chapter" data-level="1.2.6" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#edit-the-settings"><i class="fa fa-check"></i><b>1.2.6</b> Edit the Settings</a></li>
 <li class="chapter" data-level="1.2.7" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#turn-on-masking"><i class="fa fa-check"></i><b>1.2.7</b> Turn on Masking</a></li>
-<li class="chapter" data-level="" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#outputs"><i class="fa fa-check"></i>Outputs:</a></li>
+<li class="chapter" data-level="1.2.8" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#optional-depth-estimation-and-dense-point-cloud"><i class="fa fa-check"></i><b>1.2.8</b> Optional Depth estimation and Dense point cloud</a></li>
+<li class="chapter" data-level="1.2.9" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#set-training-to-start-after-creating-the-dataset"><i class="fa fa-check"></i><b>1.2.9</b> Set training to start after creating the dataset</a></li>
+<li class="chapter" data-level="1.2.10" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#create-the-dataset"><i class="fa fa-check"></i><b>1.2.10</b> Create the dataset!</a></li>
 </ul></li>
 <li class="chapter" data-level="1.3" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#splat-processing"><i class="fa fa-check"></i><b>1.3</b> Splat Processing</a>
 <ul>
 <li class="chapter" data-level="" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#supersplat"><i class="fa fa-check"></i><em>SuperSplat</em></a></li>
+<li class="chapter" data-level="1.3.1" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#open-splat-in-editor"><i class="fa fa-check"></i><b>1.3.1</b> Open Splat in Editor</a></li>
+<li class="chapter" data-level="1.3.2" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#how-to-navigate"><i class="fa fa-check"></i><b>1.3.2</b> How to navigate</a></li>
+<li class="chapter" data-level="1.3.3" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#orient-the-scene"><i class="fa fa-check"></i><b>1.3.3</b> Orient the scene</a></li>
+<li class="chapter" data-level="1.3.4" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#size-the-scene"><i class="fa fa-check"></i><b>1.3.4</b> Size the scene</a></li>
+<li class="chapter" data-level="1.3.5" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#clean-up-floaters"><i class="fa fa-check"></i><b>1.3.5</b> Clean up floaters</a></li>
+<li class="chapter" data-level="1.3.6" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#save-and-export-file"><i class="fa fa-check"></i><b>1.3.6</b> Save and Export File</a></li>
 </ul></li>
 </ul></li>
 <li class="chapter" data-level="" data-path="resources.html"><a href="resources.html"><i class="fa fa-check"></i>Resources</a></li>
@@ -147,40 +155,13 @@
 1. <strong>Structure-from-Motion</strong> algorithm uses parallax and viewing angles to determine camera locations and create a sparse point cloud from input images<br />
 2. <strong>Gaussian initialization</strong>: uses the sparse point cloud as seed points for initial Gaussians<br />
 3. <strong>Optimization process</strong> : iteratively refines the Gaussians by comparing each render to the initial images</p>
-<p>If you’re interested in learning more, you can find the original paper and repository <a href="https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/">here</a>! For now, all you need to understand is that a scene is made up of overlapping little shapes</p>
+<p>If you’re interested in learning more, you can find the original paper and repository <a href="https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/">here</a>! For now, all you need to understand is that a scene is made up of overlapping little shapes.</p>
 </div>
 <div id="history" class="section level2 unnumbered hasAnchor">
 <h2>History<a href="index.html#history" class="anchor-section" aria-label="Anchor link to header"></a></h2>
-<p>This Gaussian Splatting technique was published in 2023 by Kerbl <em>et al.</em> in their paper <a href="https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/">3D Gaussian Splatting for Real-Time Radiance Field Rendering</a>.</p>
-<p>The world is a 3D place and trying to model in 3D</p>
-<p>Old surveying methods used triangles and angles</p>
-<p>Then photogrammetry : good at shape and measurement but struggle with reflective and thin surfaces</p>
-<p>Structure AND lifelike appearance (2020 NeRF!!)</p>
-<p>Radiance field output (volumetric representation of how scene looks incl view-dependent effects) VS photogrammetry : produces mesh and texture (output is geometry, surface model)</p>
 </div>
 <div id="applications" class="section level2 unnumbered hasAnchor">
 <h2>Applications<a href="index.html#applications" class="anchor-section" aria-label="Anchor link to header"></a></h2>
-<p>Asset change and monitoring</p>
-<ul>
-<li><p>Radiance fields in workflows</p></li>
-<li><p>Historical reconstructions (if enough photos!)</p></li>
-<li><p>Better understand -&gt; better decisions</p></li>
-<li><p>Help understand enviroment</p></li>
-<li><p>City planning</p></li>
-<li><p>Disaster planning and emergency response (time is essential!)</p></li>
-<li><p>Research to industrial uses</p></li>
-<li><p>Gaussian splat = individual coloured points built from appearance</p></li>
-<li><p>Virtual time machines (infrastructure installation later hidden at construction for example)</p></li>
-<li><p>Artificial intelligence models that can understand scenes (LLM) Change detection, Hazard detection</p></li>
-<li><p>Radiance Fields queriable environments soon (not just lifelike 3D representations!)</p></li>
-<li><p>Scaleable</p></li>
-</ul>
-<p>Photogrammetry reconstruction issues with glass/ thin structures etc</p>
-<p>o Survey grade measurements</p>
-<p>o Reuse photogrammetry images</p>
-<p>o Splatting can be captured and shared by url</p>
-<p>o Communicate future plans</p>
-<p>o 3D timelapse</p>
 </div>
 <div id="examples" class="section level2 unnumbered hasAnchor">
 <h2>Examples<a href="index.html#examples" class="anchor-section" aria-label="Anchor link to header"></a></h2>

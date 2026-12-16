@@ -102,11 +102,19 @@
 <li class="chapter" data-level="1.2.5" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#set-the-preset-to-360-camera-default-settings"><i class="fa fa-check"></i><b>1.2.5</b> Set the Preset to 360-camera default settings</a></li>
 <li class="chapter" data-level="1.2.6" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#edit-the-settings"><i class="fa fa-check"></i><b>1.2.6</b> Edit the Settings</a></li>
 <li class="chapter" data-level="1.2.7" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#turn-on-masking"><i class="fa fa-check"></i><b>1.2.7</b> Turn on Masking</a></li>
-<li class="chapter" data-level="" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#outputs"><i class="fa fa-check"></i>Outputs:</a></li>
+<li class="chapter" data-level="1.2.8" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#optional-depth-estimation-and-dense-point-cloud"><i class="fa fa-check"></i><b>1.2.8</b> Optional Depth estimation and Dense point cloud</a></li>
+<li class="chapter" data-level="1.2.9" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#set-training-to-start-after-creating-the-dataset"><i class="fa fa-check"></i><b>1.2.9</b> Set training to start after creating the dataset</a></li>
+<li class="chapter" data-level="1.2.10" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#create-the-dataset"><i class="fa fa-check"></i><b>1.2.10</b> Create the dataset!</a></li>
 </ul></li>
 <li class="chapter" data-level="1.3" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#splat-processing"><i class="fa fa-check"></i><b>1.3</b> Splat Processing</a>
 <ul>
 <li class="chapter" data-level="" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#supersplat"><i class="fa fa-check"></i><em>SuperSplat</em></a></li>
+<li class="chapter" data-level="1.3.1" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#open-splat-in-editor"><i class="fa fa-check"></i><b>1.3.1</b> Open Splat in Editor</a></li>
+<li class="chapter" data-level="1.3.2" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#how-to-navigate"><i class="fa fa-check"></i><b>1.3.2</b> How to navigate</a></li>
+<li class="chapter" data-level="1.3.3" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#orient-the-scene"><i class="fa fa-check"></i><b>1.3.3</b> Orient the scene</a></li>
+<li class="chapter" data-level="1.3.4" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#size-the-scene"><i class="fa fa-check"></i><b>1.3.4</b> Size the scene</a></li>
+<li class="chapter" data-level="1.3.5" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#clean-up-floaters"><i class="fa fa-check"></i><b>1.3.5</b> Clean up floaters</a></li>
+<li class="chapter" data-level="1.3.6" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#save-and-export-file"><i class="fa fa-check"></i><b>1.3.6</b> Save and Export File</a></li>
 </ul></li>
 </ul></li>
 <li class="chapter" data-level="" data-path="resources.html"><a href="resources.html"><i class="fa fa-check"></i>Resources</a></li>
@@ -246,13 +254,32 @@ This allows a computer vision SAM (Segment Anything Model) to analyse frames and
 <p>If there’s something else you want masked out that isn’t working from a text prompt you can click on specific objects in the preview.</p>
 <p>Make sure you’ve clicked the box to <em>Cut away the fisheye border</em> and adjust the slider to a level that looks good in the preview.</p>
 </div>
-<div id="outputs" class="section level3 unnumbered hasAnchor">
-<h3>Outputs:<a href="tutorial-for-use-in-the-d4s-lab.html#outputs" class="anchor-section" aria-label="Anchor link to header"></a></h3>
-<div id="understanding-the-file-formats" class="section level4 unnumbered hasAnchor">
-<h4>Understanding the file formats<a href="tutorial-for-use-in-the-d4s-lab.html#understanding-the-file-formats" class="anchor-section" aria-label="Anchor link to header"></a></h4>
-<p>PLY (Polygon File Format) is the current industry standard for Gaussian splats. Able to store position, scale, rotation, opacity, and spherical harmonics coefficients for each Gaussian. Uncompressed files are large (~248 bytes per Gaussian)</p>
-<p>Compressed PLY from PlayCanvas/SuperSplat offers approximately 4x compression by dropping spherical harmonics data, trading some view-dependent color accuracy for smaller files.</p>
-<p>For format conversion, 3dgsconverter (Python CLI) and gsbox (cross-platform CLI) handle most conversions, while SuperSplat can export to multiple formats through its browser interface.</p>
+<div id="optional-depth-estimation-and-dense-point-cloud" class="section level3 hasAnchor" number="1.2.8">
+<h3><span class="header-section-number">1.2.8</span> Optional Depth estimation and Dense point cloud<a href="tutorial-for-use-in-the-d4s-lab.html#optional-depth-estimation-and-dense-point-cloud" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_DepthAndDense.png?raw=true" alt="Depth estimation and Dense resconstruction" /><br />
+Click the box to <em>Estimate depth and normals</em> and use the drop-down menu to select a Geometry model.<br />
+Click the box to <em>Enable dense reconstruction</em><br />
+These are both optional and will add more processing time, but if you are using a machine with enough GPU and have the processing time they are useful to include.</p>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_DepthAndNormals.png?raw=true" alt="Depth example" /><br />
+This is an example of the depth map created for one frame.</p>
+</div>
+<div id="set-training-to-start-after-creating-the-dataset" class="section level3 hasAnchor" number="1.2.9">
+<h3><span class="header-section-number">1.2.9</span> Set training to start after creating the dataset<a href="tutorial-for-use-in-the-d4s-lab.html#set-training-to-start-after-creating-the-dataset" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_Training.png?raw=true" alt="Start training" /><br />
+Click the box to <em>Start training after dataset creation</em>. and make sure to use the drop-down menu to select the 360-camera preset. If you leave the boxes blank, they will default to 1 million max splats, an SH degree of 3, and 30 000 training steps.</p>
+<p>This will allow the process to start automatically and save time if you leave it running overnight!</p>
+</div>
+<div id="create-the-dataset" class="section level3 hasAnchor" number="1.2.10">
+<h3><span class="header-section-number">1.2.10</span> Create the dataset!<a href="tutorial-for-use-in-the-d4s-lab.html#create-the-dataset" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_CreateDatasetButton.png?raw=true" alt="Create Dataset button" /><br />
+Now you’re ready to hit <em>Create dataset</em>. This will take a while. You can follow along with the progress, or leave it running and come back once it’s finished!</p>
+<div id="heres-how-to-watch-the-run" class="section level4 unnumbered hasAnchor">
+<h4>Here’s how to watch the run<a href="tutorial-for-use-in-the-d4s-lab.html#heres-how-to-watch-the-run" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_Features.png?raw=true" alt="Show the Run" />
+Along the top of the main window, the current step of the run will be highlighted in green. If you click the box to <em>Show what the run is doing</em>, you can see the outputs from the frame selection, results of the masks, identified features (shown here), etc…</p>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_MatchMap.png?raw=true" alt="Match Map" /><br />
+The match map shows identified features that are matched between different frames.</p>
+<p>When the run is finished there will be a message in the text window at the bottom and you can look at the outputs!</p>
 </div>
 </div>
 </div>
@@ -261,6 +288,34 @@ This allows a computer vision SAM (Segment Anything Model) to analyse frames and
 <div id="supersplat" class="section level3 unnumbered hasAnchor">
 <h3><em>SuperSplat</em><a href="tutorial-for-use-in-the-d4s-lab.html#supersplat" class="anchor-section" aria-label="Anchor link to header"></a></h3>
 <p>SuperSplat hosting provides the simplest path : edit your splat in the browser, export as HTML Viewer, and host on GitHub Pages, Netlify, or Vercel (all free). The result is a shareable URL that works on any modern browser.</p>
+</div>
+<div id="open-splat-in-editor" class="section level3 hasAnchor" number="1.3.1">
+<h3><span class="header-section-number">1.3.1</span> Open Splat in Editor<a href="tutorial-for-use-in-the-d4s-lab.html#open-splat-in-editor" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Editor.png?raw=true" alt="Open Editor" />
+Open the <a href="https://superspl.at/editor">SuperSplat editor</a></p>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_PLYlocation.png?raw=true" alt="Upload PLY" />
+Navigate to your PLY file following the path above from your output dataset folder and drag it into the editor.</p>
+</div>
+<div id="how-to-navigate" class="section level3 hasAnchor" number="1.3.2">
+<h3><span class="header-section-number">1.3.2</span> How to navigate<a href="tutorial-for-use-in-the-d4s-lab.html#how-to-navigate" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+</div>
+<div id="orient-the-scene" class="section level3 hasAnchor" number="1.3.3">
+<h3><span class="header-section-number">1.3.3</span> Orient the scene<a href="tutorial-for-use-in-the-d4s-lab.html#orient-the-scene" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Orient.png?raw=true" alt="Orient" /> Click on the <em>Orient</em> button along the bottom toolbar. Click to place two points tracing a vertical vertical (bottom then top). Make sure you look at your line from multiple angles and click on each vertex to adjust. Once the line is vertical click <em>Align to Grid</em> and then re-navigate your way back inside the scene.</p>
+</div>
+<div id="size-the-scene" class="section level3 hasAnchor" number="1.3.4">
+<h3><span class="header-section-number">1.3.4</span> Size the scene<a href="tutorial-for-use-in-the-d4s-lab.html#size-the-scene" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Measure.png?raw=true" alt="Measure" /> Click on the <em>Orient</em> button along the bottom toolbar. Click to place two points tracing a vertical vertical (bottom then top). Make sure you look at your line from multiple angles and click on each vertex to adjust. Once the line is vertical click <em>Align to Grid</em> and then re-navigate your way back inside the scene.</p>
+</div>
+<div id="clean-up-floaters" class="section level3 hasAnchor" number="1.3.5">
+<h3><span class="header-section-number">1.3.5</span> Clean up floaters<a href="tutorial-for-use-in-the-d4s-lab.html#clean-up-floaters" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Floater.png?raw=true" alt="Floater" />
+Here’s an example of a floater/ artifact left behind in the splat. Since there are so many tools to use, I recommend checking out this <a href="https://www.youtube.com/watch?v=8qaLfwkkSdU">video tutorial</a></p>
+</div>
+<div id="save-and-export-file" class="section level3 hasAnchor" number="1.3.6">
+<h3><span class="header-section-number">1.3.6</span> Save and Export File<a href="tutorial-for-use-in-the-d4s-lab.html#save-and-export-file" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_FileExport.png?raw=true" alt="Measure" />
+<img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Export.png?raw=true" alt="Export" /></p>
 
 </div>
 </div>

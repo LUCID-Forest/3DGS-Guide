@@ -6,13 +6,13 @@ Here we will walk through an example of a workflow for use in the D4S lab with a
 *Skip to the Examples at the end of this section to see more splats!*
 
 ## Image Capture 
-### Camera: Insta360 X5 {-}
+### Camera: Insta360 X5 {-}  
 
 ![Insta3560 X5 camera](https://github.com/averylshifflett/3dgs-guide/blob/main/images/insta360x5camera.jpg?raw=true)
 
 Provides the following [file formats](https://www.youtube.com/watch?v=l8552YkL0HE&t=144s):  
 
-##### Images: {-}
+##### Images: {-}  
 - **INSP:** Insta360 Original Photo format  
 - **DNG:** Digital Negative - large unprocessed RAW photos  
 
@@ -32,7 +32,7 @@ Always shoot with the highest practical resolution and lock the exposure to keep
 
 Attach the camera to a telescoping pole/ selfie stick and move consistently throughout the space. Try not to make any sharp turns since the parallax from the capture path is needed to create the dataset
 
-##### Types of scenes  {-}
+##### Types of scenes  {-}  
 - Bounded Scenes: inside
 - Unbounded Scenes: outside  
 -- Avoid changes in light (like going from direct sun to shadow)  
@@ -98,20 +98,62 @@ If there's something else you want masked out that isn't working from a text pro
 
 Make sure you've clicked the box to *Cut away the fisheye border* and adjust the slider to a level that looks good in the preview.  
 
+### Optional Depth estimation and Dense point cloud
+
+![Depth estimation and Dense resconstruction](https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_DepthAndDense.png?raw=true)     
+Click the box to *Estimate depth and normals* and use the drop-down menu to select a Geometry model.  
+Click the box to *Enable dense reconstruction*  
+These are both optional and will add more processing time, but if you are using a machine with enough GPU and have the processing time they are useful to include.
+
+![Depth example](https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_DepthAndNormals.png?raw=true)  
+This is an example of the depth map created for one frame.
+
+### Set training to start after creating the dataset
+![Start training](https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_Training.png?raw=true)  
+Click the box to *Start training after dataset creation*. and make sure to use the drop-down menu to select the 360-camera preset.   If you leave the boxes blank, they will default to 1 million max splats, an SH degree of 3, and 30 000 training steps.
+
+This will allow the process to start automatically and save time if you leave it running overnight!  
+
+### Create the dataset!
+![Create Dataset button](https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_CreateDatasetButton.png?raw=true)  
+Now you're ready to hit *Create dataset*. This will take a while. You can follow along with the progress, or leave it running and come back once it's finished!
+
+#### Here's how to watch the run {-}
+![Show the Run](https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_Features.png?raw=true)
+Along the top of the main window, the current step of the run will be highlighted in green. If you click the box to *Show what the run is doing*, you can see the outputs from the frame selection, results of the masks, identified features (shown here), etc...
+
+![Match Map](https://github.com/averylshifflett/3dgs-guide/blob/main/images/Spirula_MatchMap.png?raw=true)  
+The match map shows identified features that are matched between different frames.
 
 
-### Outputs: {-}
+When the run is finished there will be a message in the text window at the bottom and you can look at the outputs!
 
-#### Understanding the file formats {-}
-PLY (Polygon File Format) is the current industry standard for Gaussian splats. Able to store position, scale, rotation, opacity, and spherical harmonics coefficients for each Gaussian. Uncompressed files are large (~248 bytes per Gaussian)
+## Splat Processing  
 
-Compressed PLY from PlayCanvas/SuperSplat offers approximately 4x compression by dropping spherical harmonics data, trading some view-dependent color accuracy for smaller files.
-
-For format conversion, 3dgsconverter (Python CLI) and gsbox (cross-platform CLI) handle most conversions, while SuperSplat can export to multiple formats through its browser interface.
-
-
-## Splat Processing 
 ### *SuperSplat* {-}
 SuperSplat hosting provides the simplest path : edit your splat in the browser, export as HTML Viewer, and host on GitHub Pages, Netlify, or Vercel (all free). The result is a shareable URL that works on any modern browser.
  
+### Open Splat in Editor 
+![Open Editor](https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Editor.png?raw=true) 
+Open the [SuperSplat editor](https://superspl.at/editor)
+
+![Upload PLY](https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_PLYlocation.png?raw=true) 
+Navigate to your PLY file following the path above from your output dataset folder and drag it into the editor.
+
+### How to navigate
+
+### Orient the scene
+![Orient](https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Orient.png?raw=true) Click on the *Orient* button along the bottom toolbar. Click to place two points tracing a vertical vertical (bottom then top). Make sure you look at your line from multiple angles and click on each vertex to adjust. Once the line is vertical click *Align to Grid* and then re-navigate your way back inside the scene. 
+
+### Size the scene
+![Measure](https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Measure.png?raw=true) Click on the *Orient* button along the bottom toolbar. Click to place two points tracing a vertical vertical (bottom then top). Make sure you look at your line from multiple angles and click on each vertex to adjust. Once the line is vertical click *Align to Grid* and then re-navigate your way back inside the scene. 
+
+### Clean up floaters
+![Floater](https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Floater.png?raw=true)
+Here's an example of a floater/ artifact left behind in the splat. Since there are so many tools to use, I recommend checking out this [video tutorial](https://www.youtube.com/watch?v=8qaLfwkkSdU)
+
+### Save and Export File
+![Measure](https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_FileExport.png?raw=true)
+![Export](https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Export.png?raw=true)
+
  
