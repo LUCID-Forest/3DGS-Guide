@@ -1,26 +1,18 @@
 # Resources {-}
-[360Camera3DModelling_Story.docx](https://041gc.sharepoint.com/:w:/r/sites/msteams_9a43eb_900656/_layouts/15/Doc.aspx?sourcedoc=%7B219A7E2E-5AD3-4F04-B201-B0FE7EA50FA1%7D&file=360Camera3DModelling_Story.docx&action=default&mobileredirect=true&wdwpf=doclib-t) Last modified April 2025
 
-[3D Gaussian Splatting](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/3d_gaussian_splatting_high.pdf)
+3DGS and radiance fields in general are an actively growing field. You can check out this [research database](https://radiancefields.com/papers) updated as new papers are published for more up to date information!  
 
-[What is Gaussian Splatting?](https://radiancefields.com/what-is-gaussian-splatting)
+A very useful resource with lots of background information under the Learn tab: [RadianceFields website](https://radiancefields.com)  
 
+Internal guide from the D4S Lab on early 3DGS tests: 
+[360Camera3DModelling_Story.docx](https://041gc.sharepoint.com/:w:/r/sites/msteams_9a43eb_900656/_layouts/15/Doc.aspx?sourcedoc=%7B219A7E2E-5AD3-4F04-B201-B0FE7EA50FA1%7D&file=360Camera3DModelling_Story.docx&action=default&mobileredirect=true&wdwpf=doclib-t) Last modified April 2025  
 
-[3D Capture Guide](https://medium.com/@Jamesroha/gaussian-splatting-a-complete-student-guide-to-3d-capture-in-2026-1195a6265870)
+Original 3DGS paper and repository: [3D Gaussian Splatting](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/3d_gaussian_splatting_high.pdf)  
 
-###Helpful Videos {-}
+Guide for capturing images: 
+[3D Capture Guide](https://medium.com/@Jamesroha/gaussian-splatting-a-complete-student-guide-to-3d-capture-in-2026-1195a6265870)  
 
-[Unlocking the Mystery of Sparse Point Clouds in Gaussian Splatting](https://www.youtube.com/watch?v=RoZg_-Npi0E) 
-
-[How to Use 360 Video for 3D Gaussian Splatting (and NeRFs!)](https://www.youtube.com/watch?v=LQNBTvgljAw)
-
-
-
-[3DGS with an insta360 camera](https://www.freegaussian.ai/blog/insta360-to-gaussian-splat)
-
-
-[video](https://www.youtube.com/watch?v=kzsAnQX8f5w)
-
-[video](https://www.youtube.com/watch?v=nd084X0n7t4)
-
-[video](https://www.youtube.com/watch?v=ivLy5Hs-pfM)
+### Helpful Videos {-}  
+[3DGS with an insta360 camera](https://www.freegaussian.ai/blog/insta360-to-gaussian-splat)    
+[How to Use 360 Video for 3D Gaussian Splatting (and NeRFs!)](https://www.youtube.com/watch?v=LQNBTvgljAw)   
+[Unlocking the Mystery of Sparse Point Clouds in Gaussian Splatting](https://www.youtube.com/watch?v=RoZg_-Npi0E)   

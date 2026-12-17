@@ -118,7 +118,10 @@
 <li class="chapter" data-level="1.3.7" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#upload-splat"><i class="fa fa-check"></i><b>1.3.7</b> Upload splat</a></li>
 </ul></li>
 </ul></li>
-<li class="chapter" data-level="" data-path="resources.html"><a href="resources.html"><i class="fa fa-check"></i>Resources</a></li>
+<li class="chapter" data-level="" data-path="resources.html"><a href="resources.html"><i class="fa fa-check"></i>Resources</a>
+<ul>
+<li class="chapter" data-level="" data-path="resources.html"><a href="resources.html#helpful-videos"><i class="fa fa-check"></i>Helpful Videos</a></li>
+</ul></li>
 <li class="divider"></li>
 <li><a href="https://github.com/rstudio/bookdown" target="blank">Published with bookdown</a></li>
 
@@ -152,24 +155,33 @@
 </div>
 <div id="how-does-it-work" class="section level2 unnumbered hasAnchor">
 <h2>How does it work?<a href="index.html#how-does-it-work" class="anchor-section" aria-label="Anchor link to header"></a></h2>
-<p>3DGS scenes can be made from either still images from different angles, frames extracted from videos, or a combination of both!<br />
-1. <strong>Structure-from-Motion</strong> algorithm uses parallax and viewing angles to determine camera locations and create a sparse point cloud from input images<br />
-2. <strong>Gaussian initialization</strong>: uses the sparse point cloud as seed points for initial Gaussians<br />
-3. <strong>Optimization process</strong> : iteratively refines the Gaussians by comparing each render to the initial images</p>
+<p>3DGS scenes can be made from either still images from different angles, frames extracted from videos, or a combination of both!</p>
+<ol style="list-style-type: decimal">
+<li><strong>Structure-from-Motion</strong> algorithm uses parallax and viewing angles to determine camera locations and create a sparse point cloud from input images<br />
+</li>
+<li><strong>Gaussian initialization</strong>: uses the sparse point cloud as seed points for initial Gaussians<br />
+</li>
+<li><strong>Optimization process</strong> : iteratively refines the Gaussians by comparing each render to the initial images</li>
+</ol>
 <p>If you’re interested in learning more, you can find the original paper and repository <a href="https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/">here</a>! For now, all you need to understand is that a scene is made up of overlapping little shapes.</p>
 </div>
 <div id="history" class="section level2 unnumbered hasAnchor">
 <h2>History<a href="index.html#history" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Gaussian Splatting as a volume rendering technique was <a href="https://www.semanticscholar.org/paper/Splatting%3A-a-parallel%2C-feed-forward-volume-Westover/d3575c237b9d65b90bc5886f69fe295b53985e2f">first introduced in 1991</a>, but the modern technique was published in 2023 by Kerbl <em>et al.</em> in their paper <a href="https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/">3D Gaussian Splatting for Real-Time Radiance Field Rendering</a>.</p>
+<p>The world is a 3D place, and 3DGS is one way to represent the world alongside <a href="https://arxiv.org/abs/2003.08934">neural radiance field (NeRF)</a> representations introduced in 2020, LiDAR point clouds, and traditional photogrammetry techniques.</p>
+<p>This is still an active field of research and new technology and software are under constant development!</p>
 </div>
 <div id="applications" class="section level2 unnumbered hasAnchor">
 <h2>Applications<a href="index.html#applications" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><a href="https://na.mipmap3d.com/blogs/3d-gaussian-splatting-in-practice-use-cases-across-industries/">Applications</a></p>
+<p>Models can be made from 360-camera imagery, drone imagery, regular videos, and can even reuse old photogrammetry images!</p>
+<p>Splatting can easily shared by url and is a very useful emerging tool. 3DGS models have already been used in different industries for real estate listings, video games, sports replays, flood modelling, etc. A lot of different uses are outlined <a href="https://www.youtube.com/watch?v=TnqK1tkREOg&amp;t=5s">here</a></p>
 </div>
 <div id="examples" class="section level2 unnumbered hasAnchor">
 <h2>Examples<a href="index.html#examples" class="anchor-section" aria-label="Anchor link to header"></a></h2>
-<div id="caving" class="section level4 unnumbered hasAnchor">
-<h4>Caving<a href="index.html#caving" class="anchor-section" aria-label="Anchor link to header"></a></h4>
-<p>November 29, 2026 - White Balcony near Port Renfrew BC
-<a href="https://superspl.at/scene/0e38bdf4">Middle Balcony</a><br />
+<div id="caving-november-29-2026---white-balcony-near-port-renfrew-bc" class="section level4 unnumbered hasAnchor">
+<h4>Caving November 29, 2026 - White Balcony near Port Renfrew BC<a href="index.html#caving-november-29-2026---white-balcony-near-port-renfrew-bc" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p><a href="https://superspl.at/scene/0e38bdf4">Middle Balcony</a><br />
 <a href="https://superspl.at/scene/4e0f2ee2">Upper Balcony</a><br />
 <a href="https://www.markdownguide.org">Both Balconies</a><br />
 <a href="https://superspl.at/scene/1018581c">Main Entrance</a><br />
