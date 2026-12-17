@@ -19,3 +19,4 @@ orient-the-scene
 size-the-scene
 clean-up-floaters
 save-and-export-file
+upload-splat

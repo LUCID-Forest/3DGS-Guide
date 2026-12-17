@@ -13,19 +13,31 @@ site: bookdown::bookdown_site
  
 ## How does it work? {-}
 3DGS scenes can be made from either still images from different angles, frames extracted from videos, or a combination of both!  
+   
 1. **Structure-from-Motion** algorithm uses parallax and viewing angles to determine camera locations and create a sparse point cloud from input images   
 2. **Gaussian initialization**: uses the sparse point cloud as seed points for initial Gaussians   
 3. **Optimization process** : iteratively refines the Gaussians by comparing each render to the initial images
 
 If you're interested in learning more, you can find the original paper and repository [here](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/)! For now, all you need to understand is that a scene is made up of overlapping little shapes.
 
-## History {-}
+## History {-} 
+Gaussian Splatting as a volume rendering technique was [first introduced in 1991](https://www.semanticscholar.org/paper/Splatting%3A-a-parallel%2C-feed-forward-volume-Westover/d3575c237b9d65b90bc5886f69fe295b53985e2f), but the modern technique was published in 2023 by Kerbl *et al.* in their paper [3D Gaussian Splatting for Real-Time Radiance Field Rendering](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/). 
+
+The world is a 3D place, and 3DGS is one way to represent the world alongside [neural radiance field (NeRF)](https://arxiv.org/abs/2003.08934) representations introduced in 2020, LiDAR point clouds, and traditional photogrammetry techniques. 
+
+This is still an active field of research and new technology and software are under constant development! 
 
 ## Applications {-}
 
+[Applications](https://na.mipmap3d.com/blogs/3d-gaussian-splatting-in-practice-use-cases-across-industries/)
+
+Models can be made from 360-camera imagery, drone imagery, regular videos, and can even reuse old photogrammetry images! 
+
+Splatting can easily shared by url and is a very useful emerging tool. 3DGS models have already been used in different industries for real estate listings, video games, sports replays, flood modelling, etc. A lot of different uses are outlined [here](https://www.youtube.com/watch?v=TnqK1tkREOg&t=5s)
+
+
 ## Examples {-}
-#### Caving {-}
-November 29, 2026 -  White Balcony near Port Renfrew BC
+#### Caving November 29, 2026 -  White Balcony near Port Renfrew BC {-}
 [Middle Balcony](https://superspl.at/scene/0e38bdf4)  
 [Upper Balcony](https://superspl.at/scene/4e0f2ee2)  
 [Both Balconies](https://www.markdownguide.org)  

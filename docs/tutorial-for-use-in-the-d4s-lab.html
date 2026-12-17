@@ -23,7 +23,7 @@
 <meta name="author" content="Averyl Shifflett" />
 
 
-<meta name="date" content="2026-12-16" />
+<meta name="date" content="2026-12-17" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -115,6 +115,7 @@
 <li class="chapter" data-level="1.3.4" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#size-the-scene"><i class="fa fa-check"></i><b>1.3.4</b> Size the scene</a></li>
 <li class="chapter" data-level="1.3.5" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#clean-up-floaters"><i class="fa fa-check"></i><b>1.3.5</b> Clean up floaters</a></li>
 <li class="chapter" data-level="1.3.6" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#save-and-export-file"><i class="fa fa-check"></i><b>1.3.6</b> Save and Export File</a></li>
+<li class="chapter" data-level="1.3.7" data-path="tutorial-for-use-in-the-d4s-lab.html"><a href="tutorial-for-use-in-the-d4s-lab.html#upload-splat"><i class="fa fa-check"></i><b>1.3.7</b> Upload splat</a></li>
 </ul></li>
 </ul></li>
 <li class="chapter" data-level="" data-path="resources.html"><a href="resources.html"><i class="fa fa-check"></i>Resources</a></li>
@@ -287,13 +288,13 @@ The match map shows identified features that are matched between different frame
 <h2><span class="header-section-number">1.3</span> Splat Processing<a href="tutorial-for-use-in-the-d4s-lab.html#splat-processing" class="anchor-section" aria-label="Anchor link to header"></a></h2>
 <div id="supersplat" class="section level3 unnumbered hasAnchor">
 <h3><em>SuperSplat</em><a href="tutorial-for-use-in-the-d4s-lab.html#supersplat" class="anchor-section" aria-label="Anchor link to header"></a></h3>
-<p>SuperSplat hosting provides the simplest path : edit your splat in the browser, export as HTML Viewer, and host on GitHub Pages, Netlify, or Vercel (all free). The result is a shareable URL that works on any modern browser.</p>
+<p>SuperSplatallows you to edit and host your splat with a shareable URL.</p>
 </div>
 <div id="open-splat-in-editor" class="section level3 hasAnchor" number="1.3.1">
 <h3><span class="header-section-number">1.3.1</span> Open Splat in Editor<a href="tutorial-for-use-in-the-d4s-lab.html#open-splat-in-editor" class="anchor-section" aria-label="Anchor link to header"></a></h3>
-<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Editor.png?raw=true" alt="Open Editor" />
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Editor.png?raw=true" alt="Open Editor" /><br />
 Open the <a href="https://superspl.at/editor">SuperSplat editor</a></p>
-<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_PLYlocation.png?raw=true" alt="Upload PLY" />
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_PLYlocation.png?raw=true" alt="Upload PLY" /><br />
 Navigate to your PLY file following the path above from your output dataset folder and drag it into the editor.</p>
 </div>
 <div id="how-to-navigate" class="section level3 hasAnchor" number="1.3.2">
@@ -301,21 +302,33 @@ Navigate to your PLY file following the path above from your output dataset fold
 </div>
 <div id="orient-the-scene" class="section level3 hasAnchor" number="1.3.3">
 <h3><span class="header-section-number">1.3.3</span> Orient the scene<a href="tutorial-for-use-in-the-d4s-lab.html#orient-the-scene" class="anchor-section" aria-label="Anchor link to header"></a></h3>
-<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Orient.png?raw=true" alt="Orient" /> Click on the <em>Orient</em> button along the bottom toolbar. Click to place two points tracing a vertical vertical (bottom then top). Make sure you look at your line from multiple angles and click on each vertex to adjust. Once the line is vertical click <em>Align to Grid</em> and then re-navigate your way back inside the scene.</p>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Orient.png?raw=true" alt="Orient" /> Click on the <em>Orient</em> button along the bottom toolbar. Click to place two points tracing a vertical (bottom then top). Make sure you look at your line from multiple angles and click on each vertex to adjust. Once the line is vertical click <em>Align to Grid</em> and then re-navigate your way back inside the scene.</p>
 </div>
 <div id="size-the-scene" class="section level3 hasAnchor" number="1.3.4">
 <h3><span class="header-section-number">1.3.4</span> Size the scene<a href="tutorial-for-use-in-the-d4s-lab.html#size-the-scene" class="anchor-section" aria-label="Anchor link to header"></a></h3>
-<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Measure.png?raw=true" alt="Measure" /> Click on the <em>Orient</em> button along the bottom toolbar. Click to place two points tracing a vertical vertical (bottom then top). Make sure you look at your line from multiple angles and click on each vertex to adjust. Once the line is vertical click <em>Align to Grid</em> and then re-navigate your way back inside the scene.</p>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Measure.png?raw=true" alt="Measure" /> Click on the <em>Measure</em> button along the bottom toolbar. Click to place two points and adjust the measurement if needed. Same as with orienting the scene, it’s important to look at your line from multiple angles and click on each vertex to adjust.</p>
 </div>
 <div id="clean-up-floaters" class="section level3 hasAnchor" number="1.3.5">
 <h3><span class="header-section-number">1.3.5</span> Clean up floaters<a href="tutorial-for-use-in-the-d4s-lab.html#clean-up-floaters" class="anchor-section" aria-label="Anchor link to header"></a></h3>
 <p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Floater.png?raw=true" alt="Floater" />
-Here’s an example of a floater/ artifact left behind in the splat. Since there are so many tools to use, I recommend checking out this <a href="https://www.youtube.com/watch?v=8qaLfwkkSdU">video tutorial</a></p>
+Here’s an example of a floater/ artifact left behind in the splat.<br />
+Since there are so many tools to use, I recommend checking out this <a href="https://www.youtube.com/watch?v=8qaLfwkkSdU">video tutorial</a> on ways to remove floaters from your splat.</p>
 </div>
 <div id="save-and-export-file" class="section level3 hasAnchor" number="1.3.6">
 <h3><span class="header-section-number">1.3.6</span> Save and Export File<a href="tutorial-for-use-in-the-d4s-lab.html#save-and-export-file" class="anchor-section" aria-label="Anchor link to header"></a></h3>
-<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_FileExport.png?raw=true" alt="Measure" />
-<img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Export.png?raw=true" alt="Export" /></p>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_FileExport.png?raw=true" alt="File Export" /><br />
+Under the <em>File</em> drop-down, select <em>Export</em> as a <em>PLY file</em><br />
+<img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Export.png?raw=true" alt="Export" /><br />
+Choose your location (the same as the original PLY file) and rename it. Click to <em>Compress the PLY</em>. this will save file space and will speed up rendering time once you publish.</p>
+</div>
+<div id="upload-splat" class="section level3 hasAnchor" number="1.3.7">
+<h3><span class="header-section-number">1.3.7</span> Upload splat<a href="tutorial-for-use-in-the-d4s-lab.html#upload-splat" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_UploadButton.png?raw=true" alt="Upload Splat" /><br />
+Make sure you’re signed into SuperSplat (or make an account with PlayCanvas if you don’t have one yet) and click the <em>Upload</em> button</p>
+<div class="float">
+<img src="https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_UploadNewScene.png?raw=true" alt="Upload Splat" />
+<div class="figcaption">Upload Splat</div>
+</div>
 
 </div>
 </div>
