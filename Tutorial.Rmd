@@ -142,24 +142,24 @@ Navigate to your PLY file following the path above from your output dataset fold
 
 ### How to navigate
 
-### Orient the scene
+#### Orient the scene
 ![Orient](https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Orient.png?raw=true) Click on the *Orient* button along the bottom toolbar. Click to place two points tracing a vertical (bottom then top). Make sure you look at your line from multiple angles and click on each vertex to adjust. Once the line is vertical click *Align to Grid* and then re-navigate your way back inside the scene. 
 
-### Size the scene
+#### Size the scene
 ![Measure](https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Measure.png?raw=true) Click on the *Measure* button along the bottom toolbar. Click to place two points and adjust the measurement if needed. Same as with orienting the scene, it's important to look at your line from multiple angles and click on each vertex to adjust.
 
-### Clean up floaters
+#### Clean up floaters
 ![Floater](https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Floater.png?raw=true)
 Here's an example of a floater/ artifact left behind in the splat.  
 Since there are so many tools to use, I recommend checking out this [video tutorial](https://www.youtube.com/watch?v=8qaLfwkkSdU) on ways to remove floaters from your splat.
 
-### Save and Export File
+#### Save and Export File
 ![File Export](https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_FileExport.png?raw=true)  
 Under the *File* drop-down, select *Export* as a *PLY file*  
 ![Export](https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Export.png?raw=true)  
 Choose your location (the same as the original PLY file) and rename it. Click to *Compress the PLY*. this will save file space and will speed up rendering time once you publish.
 
-### Upload splat
+#### Upload splat
 ![Upload Splat](https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_UploadButton.png?raw=true)  
 Make sure you're signed into SuperSplat (or make an account with PlayCanvas if you don't have one yet) and click the *Upload* button  
 
