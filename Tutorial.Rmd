@@ -140,7 +140,7 @@ Open the [SuperSplat editor](https://superspl.at/editor)
 ![Upload PLY](https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_PLYlocation.png?raw=true)   
 Navigate to your PLY file following the path above from your output dataset folder and drag it into the editor.
 
-### How to navigate
+### How to navigate in SuperSplat
 
 #### Orient the scene
 ![Orient](https://github.com/averylshifflett/3dgs-guide/blob/main/images/SS_Orient.png?raw=true) Click on the *Orient* button along the bottom toolbar. Click to place two points tracing a vertical (bottom then top). Make sure you look at your line from multiple angles and click on each vertex to adjust. Once the line is vertical click *Align to Grid* and then re-navigate your way back inside the scene. 
