@@ -8,7 +8,7 @@ Here we will walk through an example of a workflow for use in the D4S lab with a
 ## Image Capture 
 ### Camera: Insta360 X5 {-}  
 
-![Insta360 X5 camera](https://github.com/LUCID-Forest/3DGS-Guide/blob/main/images/insta360x5camera.jpg?raw=true){width=250px}
+![Insta360 X5 camera](https://github.com/LUCID-Forest/3DGS-Guide/blob/main/images/insta360x5camera.jpg?raw=true){height=250px}
 
 Provides the following [file formats](https://www.youtube.com/watch?v=l8552YkL0HE&t=144s):  
 
