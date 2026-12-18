@@ -16,4 +16,4 @@ Guide for capturing images:
 [3DGS with an insta360 camera](https://www.freegaussian.ai/blog/insta360-to-gaussian-splat)    
 [How to Use 360 Video for 3D Gaussian Splatting (and NeRFs!)](https://www.youtube.com/watch?v=LQNBTvgljAw)   
 [Unlocking the Mystery of Sparse Point Clouds in Gaussian Splatting](https://www.youtube.com/watch?v=RoZg_-Npi0E)   
-[Spirula Studio Guide](https://www.youtube.com/watch?v=2nG0XgPiEmY&list=PLEDqyN8fh4J4)
+[Spirula Studio Introduction](https://www.youtube.com/watch?v=2nG0XgPiEmY&list=PLEDqyN8fh4J4)
